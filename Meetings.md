@@ -56,4 +56,27 @@ the code, and begin working on Delivery #1.
 <img width="709" height="371" alt="Screenshot 2026-02-12 at 12 21 09 PM" src="https://github.com/user-attachments/assets/7c18abca-555e-4497-b728-0eb925af998e" />
 
 ## Weekly 3 - 07/02/2026
-[Weekly Meeting 3.docx](https://github.com/user-attachments/files/25170929/Weekly.Meeting.3.docx)
+##### Juan José Álvarez:
+- What work did you complete last week?
+Last week, I worked with the team on defining and organizing the project requirements. We focused on structuring the MUST requirements in the backlog and uploaded to GitHub and the Wiki.
+- Are you facing any problems or issues?
+No, there are no major issues at the moment. The team has been working collaboratively and the tasks are progressing as planned.
+- What have you planned for this week?
+For this week, we plan to continue working on the project requirements, support the completion of Deliverable 1, and coordinate with the team to ensure all assigned tasks are completed on time.
+
+##### Helen Sanabria:
+- What work did you complete last week?
+As a team, we defined and added the MUST requirements to the project backlog. We also wrote the formal descriptions for those requirements. Additionally, we uploaded the weekly meeting notes for Weeks 1 and 2 to GitHub.
+- Are you facing any problems or issues?
+No, we always collaborate and complete tasks on time. However, we aim to be more time-efficient in how we execute the work.
+- What have you planned for this week?
+We plan to assign specific parts of the deliverable to team members to complete it before the submission deadline. We also plan to stay on track with our weekly tasks.
+
+##### Viviana Arango: 
+- What work did you complete last week?
+We defined some requirements in the backlog. We also uploaded the activities already completed to the Wiki and defined some ideas for the project.
+- Are you facing any problems or issues?
+No, honestly everything is going according to the work plan, in an organized way, following the dates and planning the next meetings.
+- What have you planned for this week?
+Continue working on the requirements, complete the weekly tasks, and start working on Deliverable 1.
+
