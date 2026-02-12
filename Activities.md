@@ -2,7 +2,8 @@
 
 
 ## Product Vision Board
-[Product Vision Board.pdf](https://github.com/user-attachments/files/24987083/Product.Vision.Board.pdf)
+<img width="1256" height="706" alt="Screenshot 2026-02-12 at 12 06 24 PM" src="https://github.com/user-attachments/assets/935d7064-c691-4bb1-9b7d-47f9432f9056" />
+
 
 # Elevator Pitch
 
