@@ -26,7 +26,34 @@ This week, we will focus on organizing requirements and moving forward.
 
 
 ## Weekly 2 - 31/01/2026
-[Weekly Meeting 2.pdf](https://github.com/user-attachments/files/24987071/Weekly.Meeting.2.pdf)
+##### Juan José Álvarez:
+- What work did you complete last week?
+We did the Product Vision Board, and we created the repository, wiki, and the backlog.
+- Are you facing any problems or issues?
+No, we are not facing any trouble; we are a great team.
+- What have you planned for this week?
+We have planned to work on the remaining requirements, develop some requirements in
+code, and complete Deliverable 1.
+
+##### Viviana Arango
+- What work did you complete last week?
+We worked on the product vision board along with the requirements planning.
+- Are you facing any problems or issues?
+No, we haven’t faced any problems so far. We have been working properly on the activities.
+- What have you planned for this week?
+We plan to finish the prioritization and specification of requirements, as well as think about ideas for the MVP design.
+
+##### Helen Sanabria:
+- What work did you complete last week?
+Our team has set up the GitHub repository, created a Product Vision Board, and defined
+the 20 project requirements. We have also selected the 6 key requirements to prioritize for
+our MVP.
+- Are you facing any problem or issues?
+No, we have good communication and always try to get on the same page.
+- What have you planned for this week?
+We plan to continue filling the backlog with the remaining requirements, start developing
+the code, and begin working on Delivery #1.
+<img width="709" height="371" alt="Screenshot 2026-02-12 at 12 21 09 PM" src="https://github.com/user-attachments/assets/7c18abca-555e-4497-b728-0eb925af998e" />
 
 ## Weekly 3 - 07/02/2026
 [Weekly Meeting 3.docx](https://github.com/user-attachments/files/25170929/Weekly.Meeting.3.docx)
