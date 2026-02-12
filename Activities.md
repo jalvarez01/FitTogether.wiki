@@ -3,10 +3,14 @@
 
 ## Product Vision Board
 <img width="1256" height="706" alt="Screenshot 2026-02-12 at 12 06 24 PM" src="https://github.com/user-attachments/assets/935d7064-c691-4bb1-9b7d-47f9432f9056" />
+<img width="1254" height="700" alt="Screenshot 2026-02-12 at 12 07 11 PM" src="https://github.com/user-attachments/assets/4a94f47d-cdfb-4ee3-834c-96f91e7cd2df" />
+<img width="1248" height="701" alt="Screenshot 2026-02-12 at 12 07 48 PM" src="https://github.com/user-attachments/assets/60ae7394-3227-4b61-8195-0f79cbdc82d4" />
+<img width="1249" height="700" alt="Screenshot 2026-02-12 at 12 08 19 PM" src="https://github.com/user-attachments/assets/b4a2b0b0-e353-49ec-8965-5b3ca2080421" />
+<img width="1250" height="701" alt="Screenshot 2026-02-12 at 12 09 28 PM" src="https://github.com/user-attachments/assets/d13fc446-43ab-4b79-a78f-6436afaa139b" />
+<img width="1249" height="701" alt="Screenshot 2026-02-12 at 12 10 51 PM" src="https://github.com/user-attachments/assets/fb930a6d-c60f-475a-835e-dc1a963deb6e" />
+<img width="1244" height="698" alt="Screenshot 2026-02-12 at 12 11 18 PM" src="https://github.com/user-attachments/assets/31ce668c-3d7a-4f28-a363-9b3737cd6b50" />
 
-
-# Elevator Pitch
-
+## Elevator Pitch
 Do you know why most people quit the gym within the first few months? Not because they can’t — but because they lose motivation and feel alone.
 
 Today’s fitness apps focus on tracking calories and workouts. Social media promotes comparison and unrealistic standards. Neither truly addresses emotional accountability or real support.
