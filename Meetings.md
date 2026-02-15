@@ -84,27 +84,24 @@ Continue working on the requirements, complete the weekly tasks, and start worki
 
 #### Juan José Álvarez
 
-What work did you complete last week?
-- Last week, we began developing the application by implementing the base HTML structure and defining the system architecture to align with the project requirements.
+- What work did you complete last week?
+Last week, we began developing the application by implementing the base HTML structure and defining the system architecture to align with the project requirements.
 
-Are you facing any problems or issues?
-- No, we are progressing according to the planned schedule and meeting our estimated deadlines.
+- Are you facing any problems or issues?
+No, we are progressing according to the planned schedule and meeting our estimated deadlines.
 
-What have you planned for this week?
-- This week, we plan to continue implementing the core requirements for the MVP and prepare for Review 1.
+- What have you planned for this week?
+This week, we plan to continue implementing the core requirements for the MVP and prepare for Review 1.
 
 
 #### Viviana Arango
 - What work did you complete last week?
-
 Last week, we started developing the web application, divided the requirements among the team members, delivered Deliverable 1, and reorganized the requirements according to the professor’s feedback.
 
 - Are you facing any problems or issues?
-
 No, we are working according to the planned deadlines.
 
 - What have you planned for this week?
-
 This week, we plan to finish the development of the first six functional requirements and prepare for the review.
 
 #### Helen Sanabria
