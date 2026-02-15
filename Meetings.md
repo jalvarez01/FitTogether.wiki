@@ -106,4 +106,10 @@ This week, we plan to finish the development of the first six functional require
 
 #### Helen Sanabria
 
+- What work did you complete last week? We finished adding all the requirements to the backlog and corrected them. We distributed and assigned the requirements that each person will work on for the web app development, and we finished everything related to deliverable 1.
+
+- Are you facing any problems or issues? No, we always collaborate and complete tasks on time. We have good communication.
+
+- What have you planned for this week? We plan to develop six requirements for the web app. In my case, I'm in charge of enabling users to search for friends to send friend requests and to interact with feed posts.
+
 <img width="1311" height="603" alt="IMG_6461" src="https://github.com/user-attachments/assets/9e3da7e2-658b-4796-817a-5d3314f265d2" />
