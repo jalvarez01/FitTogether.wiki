@@ -106,3 +106,4 @@ This week, we plan to finish the development of the first six functional require
 
 #### Helen Sanabria
 
+<img width="1311" height="603" alt="IMG_6461" src="https://github.com/user-attachments/assets/9e3da7e2-658b-4796-817a-5d3314f265d2" />
