@@ -148,6 +148,8 @@ We had some problems with pushing the requisites from eachs ones branch to the m
 
 
 - What have you planned for this week?
+We had some problems with pushing the requisites from eachs ones branch to the main, beacuse it had some comflictos 
+
 
 
 
