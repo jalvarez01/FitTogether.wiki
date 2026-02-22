@@ -131,15 +131,11 @@ We plan to divide the requirements that we will work on for the second sprint. A
 # Retrospectives
 
 ## Retrospective Sprint 1 - 20/02/2026
-#### Viviana Arango
 - What should we continue to do?
-We should continue maintaining clear communication within the team and supporting each other when someone encounters difficulties. Dividing tasks based on each member’s strengths has worked very well, so we should keep organizing our work this way. We should also continue holding regular weekly meetings to track progress and stay aligned.
 
 - What should we start doing?
-We should start reviewing our code more frequently before merging changes into the main branch to avoid conflicts and errors. Additionally, we could improve our documentation to keep track of decisions and technical implementations more clearly. Planning small integration checkpoints during the sprint could also help us detect issues earlier.
 
 - What should we stop doing?
-We should stop merging changes without first pulling the latest updates from the main branch, as this can create unnecessary conflicts. We should also avoid pushing incomplete or untested features to shared branches to maintain project stability.
 
 
 
