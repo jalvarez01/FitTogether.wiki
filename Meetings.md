@@ -140,9 +140,11 @@ We plan to choose the functionalities for Sprint 2, distribute the tasks among t
 
 #### Juan José Álvarez
 - What work did you complete last week?
-
+Last week we reviewed the first sprint, with the MVP completed and delivered, and we polished the final details on the implementation of the features. 
 
 - Are you facing any problems or issues?
+
+We had some problems with pushing the requisites from eachs ones branch to the main, beacuse it had some comflicts 
 
 
 - What have you planned for this week?
