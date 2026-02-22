@@ -126,16 +126,43 @@ Not really. The team has been working according to each member’s strengths, an
 We plan to divide the requirements that we will work on for the second sprint. Additionally, we will continue holding our weekly meetings and start developing the new requirements assigned for this sprint.
 
 
+#### Helen Sanabria
+
+- What work did you complete last week?
+We finished Sprint 1, and each of us managed to complete the requirements we had agreed on. In my case, I worked on the features that allow users to search for other users through a search bar and interact with the feed.
+
+- Are you facing any problems or issues?
+We had one main issue: at some point, all three of us were working on the same part of the code, and when we finished individually, it was a bit challenging to make everything compatible—especially with the limited time we had. Still, we communicated well, managed to resolve the problem, and took it as a learning experience for future sprints.
+
+- What have you planned for this week?
+We plan to choose the functionalities for Sprint 2, distribute the tasks among the team, and start planning how to implement them in our FitTogether web app.
+
+
+#### Juan José Álvarez
+- What work did you complete last week?
+
+
+- Are you facing any problems or issues?
+
+
+- What have you planned for this week?
+
+
+
 ***
 
 # Retrospectives
 
 ## Retrospective Sprint 1 - 20/02/2026
+
 - What should we continue to do?
+We should continue communicating clearly, expressing our ideas respectfully, and remaining open to others' perspectives in order to reach agreements and achieve the best possible version of the project. We should also keep completing our assigned tasks and requirements on time, while staying aligned as a team to maintain a shared vision of the final product we aim to deliver.
 
 - What should we start doing?
+We should start planning our tasks more realistically, considering the time each requirement really takes. We also need to start testing our code locally before pushing it, to catch errors earlier and avoid breaking things for others. Another thing we should start doing is having quick check-ins during the week, not just at the end, so we can spot problems early and help each other out if someone gets stuck. This way, we can keep everything on track and avoid last-minute chaos.
 
 - What should we stop doing?
+We should stop leaving our code implementation until the last week of the sprint. It caused unnecessary stress and made it harder to merge everything on time. Also, we need to avoid working on the same files without coordinating, because that led to compatibility issues when merging our branches into main. From now on, we'll make sure to pull the latest changes before starting to code and communicate better about who's working on what.
 
 
 
