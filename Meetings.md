@@ -1,7 +1,7 @@
 # Weeklys
 
 ## Weekly 1 - 24/01/2026 
-##### Helen Sanabria:
+##### Helen Sanabria
 - Are you facing any problem or issues?
 No, we had a clear understanding of what we wanted to do and each member
 contributed to the deliverable.
@@ -26,7 +26,7 @@ This week, we will focus on organizing requirements and moving forward.
 
 
 ## Weekly 2 - 31/01/2026
-##### Juan José Álvarez:
+##### Juan José Álvarez
 - What work did you complete last week?
 We did the Product Vision Board, and we created the repository, wiki, and the backlog.
 - Are you facing any problems or issues?
@@ -43,7 +43,7 @@ No, we haven’t faced any problems so far. We have been working properly on the
 - What have you planned for this week?
 We plan to finish the prioritization and specification of requirements, as well as think about ideas for the MVP design.
 
-##### Helen Sanabria:
+##### Helen Sanabria
 - What work did you complete last week?
 Our team has set up the GitHub repository, created a Product Vision Board, and defined
 the 20 project requirements. We have also selected the 6 key requirements to prioritize for
@@ -56,7 +56,7 @@ the code, and begin working on Delivery #1.
 <img width="709" height="371" alt="Screenshot 2026-02-12 at 12 21 09 PM" src="https://github.com/user-attachments/assets/7c18abca-555e-4497-b728-0eb925af998e" />
 
 ## Weekly 3 - 07/02/2026
-##### Juan José Álvarez:
+##### Juan José Álvarez
 - What work did you complete last week?
 Last week, I worked with the team on defining and organizing the project requirements. We focused on structuring the MUST requirements in the backlog and uploaded to GitHub and the Wiki.
 - Are you facing any problems or issues?
@@ -64,7 +64,7 @@ No, there are no major issues at the moment. The team has been working collabora
 - What have you planned for this week?
 For this week, we plan to continue working on the project requirements, support the completion of Deliverable 1, and coordinate with the team to ensure all assigned tasks are completed on time.
 
-##### Helen Sanabria:
+##### Helen Sanabria
 - What work did you complete last week?
 As a team, we defined and added the MUST requirements to the project backlog. We also wrote the formal descriptions for those requirements. Additionally, we uploaded the weekly meeting notes for Weeks 1 and 2 to GitHub.
 - Are you facing any problems or issues?
@@ -72,7 +72,7 @@ No, we always collaborate and complete tasks on time. However, we aim to be more
 - What have you planned for this week?
 We plan to assign specific parts of the deliverable to team members to complete it before the submission deadline. We also plan to stay on track with our weekly tasks.
 
-##### Viviana Arango: 
+##### Viviana Arango
 - What work did you complete last week?
 We defined some requirements in the backlog. We also uploaded the activities already completed to the Wiki and defined some ideas for the project.
 - Are you facing any problems or issues?
@@ -113,3 +113,33 @@ This week, we plan to finish the development of the first six functional require
 - What have you planned for this week? We plan to develop six requirements for the web app. In my case, I'm in charge of enabling users to search for friends to send friend requests and to interact with feed posts.
 
 <img width="1311" height="603" alt="IMG_6461" src="https://github.com/user-attachments/assets/9e3da7e2-658b-4796-817a-5d3314f265d2" />
+
+## Weekly 5 - 21/02/2026
+#### Viviana Arango
+- What work did you complete last week?
+We completed the development of the MVP for the first sprint. This included implementing the core functionalities and ensuring that the main user flow was working properly.
+
+- Are you facing any problems or issues?
+Not really. The team has been working according to each member’s strengths, and we have been able to support each other whenever someone faced a challenge. Communication has been clear, which has helped us avoid major issues.
+
+- What have you planned for this week?
+We plan to divide the requirements that we will work on for the second sprint. Additionally, we will continue holding our weekly meetings and start developing the new requirements assigned for this sprint.
+
+
+***
+
+# Retrospectives
+
+## Retrospective Sprint 1 - 20/02/2026
+#### Viviana Arango
+- What should we continue to do?
+We should continue maintaining clear communication within the team and supporting each other when someone encounters difficulties. Dividing tasks based on each member’s strengths has worked very well, so we should keep organizing our work this way. We should also continue holding regular weekly meetings to track progress and stay aligned.
+
+- What should we start doing?
+We should start reviewing our code more frequently before merging changes into the main branch to avoid conflicts and errors. Additionally, we could improve our documentation to keep track of decisions and technical implementations more clearly. Planning small integration checkpoints during the sprint could also help us detect issues earlier.
+
+- What should we stop doing?
+We should stop merging changes without first pulling the latest updates from the main branch, as this can create unnecessary conflicts. We should also avoid pushing incomplete or untested features to shared branches to maintain project stability.
+
+
+
