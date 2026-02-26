@@ -149,6 +149,8 @@ We faced some issues when pushing each person’s work from their branch into th
 - What have you planned for this week?
 This week we plan to define the scope of Sprint 2, prioritize the new requirements, and distribute tasks more clearly to avoid overlapping work. We will also continue holding weekly meetings, start implementing the new sprint features, and keep the main branch stable by merging changes more frequently and resolving conflicts early.
 
+<img width="1470" height="956" alt="Screenshot 2026-02-26 at 9 08 08 AM" src="https://github.com/user-attachments/assets/e47db20c-1a65-4e66-9fc8-8482f578bf48" />
+
 ***
 
 # Retrospectives
