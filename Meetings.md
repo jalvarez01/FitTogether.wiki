@@ -162,10 +162,13 @@ This week we plan to define the scope of Sprint 2, prioritize the new requiremen
 
 #### Juan José Álvarez
 - What work did you complete last week?
+Last week, we planned the sprint and organized the backlog. We also started learning about the technologies that we are going to implement in the project and reviewed how they could support the system architecture.
 
 - Are you facing any problems or issues?
+No, we are not facing any major problems right now. The team is working in a clean environment, and everything is progressing normally.
 
 - What have you planned for this week?
+This week, we plan to start developing the functional requirements and begin implementing the first features of the system.
 
 #### Helen Sanabria
 
