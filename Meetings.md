@@ -151,14 +151,17 @@ This week we plan to define the scope of Sprint 2, prioritize the new requiremen
 
 <img width="1470" height="956" alt="Screenshot 2026-02-26 at 9 08 08 AM" src="https://github.com/user-attachments/assets/e47db20c-1a65-4e66-9fc8-8482f578bf48" />
 
-## Weekly 5 - 21/02/2026
+## Weekly 6 - 28/02/2026
 
 #### Viviana Arango
 - What work did you complete last week?
+I completed the development of the requirements planned for the second sprint, specifically the implementation of the streak feature and the restriction of posts based on training days.
 
 - Are you facing any problems or issues?
+No, so far we have been working at a good pace and everyone is attentive to the development of the project.
 
 - What have you planned for this week?
+Hold the weekly meeting, support my teammates if they need me to test any functionality, and start working on the deliverable.
 
 #### Juan José Álvarez
 - What work did you complete last week?
