@@ -30,7 +30,7 @@ FitTogether transforms fitness into a shared commitment — not a performance.
 ### Component Diagram
 ![CamScanner 6-03-26 22 20_1](https://github.com/user-attachments/assets/127285da-6b22-4fe0-889b-49f6750e1a1c)
 
-###Data Diagram
+### Data Diagram
 ![CamScanner 6-03-26 22 20_2](https://github.com/user-attachments/assets/cf787174-da7b-4f25-8714-98007ec25eca)
 
 ### Detail Diagram
