@@ -24,3 +24,17 @@ What makes us different is that we combine habit tracking, streak systems, and s
 We are currently building an MVP focused on private networks, activity feeds, and interaction tools that reinforce motivation through connection, not competition.
 
 FitTogether transforms fitness into a shared commitment — not a performance.
+
+## Diagrams
+
+### Component Diagram
+![CamScanner 6-03-26 22 20_1](https://github.com/user-attachments/assets/127285da-6b22-4fe0-889b-49f6750e1a1c)
+
+###Data Diagram
+![CamScanner 6-03-26 22 20_2](https://github.com/user-attachments/assets/cf787174-da7b-4f25-8714-98007ec25eca)
+
+### Detail Diagram
+![CamScanner 6-03-26 22 20_3](https://github.com/user-attachments/assets/f94ca051-3623-48bd-a906-9a374b69cf3a)
+
+
+ 
