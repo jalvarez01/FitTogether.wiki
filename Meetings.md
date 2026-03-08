@@ -1,6 +1,7 @@
 # Weeklys
 
 ## Weekly 1 - 24/01/2026 
+
 ##### Helen Sanabria
 - Are you facing any problem or issues?
 No, we had a clear understanding of what we wanted to do and each member
@@ -26,6 +27,7 @@ This week, we will focus on organizing requirements and moving forward.
 
 
 ## Weekly 2 - 31/01/2026
+
 ##### Juan José Álvarez
 - What work did you complete last week?
 We did the Product Vision Board, and we created the repository, wiki, and the backlog.
@@ -85,7 +87,6 @@ Continue working on the requirements, complete the weekly tasks, and start worki
 ## Weekly 4 - 15/02/2026
 
 #### Juan José Álvarez
-
 - What work did you complete last week?
 Last week, we began developing the application by implementing the base HTML structure and defining the system architecture to align with the project requirements.
 
@@ -106,8 +107,8 @@ No, we are working according to the planned deadlines.
 - What have you planned for this week?
 This week, we plan to finish the development of the first six functional requirements and prepare for the review.
 
-#### Helen Sanabria
 
+#### Helen Sanabria
 - What work did you complete last week? We finished adding all the requirements to the backlog and corrected them. We distributed and assigned the requirements that each person will work on for the web app development, and we finished everything related to deliverable 1.
 
 - Are you facing any problems or issues? No, we always collaborate and complete tasks on time. We have good communication.
@@ -130,7 +131,6 @@ We plan to divide the requirements that we will work on for the second sprint. A
 
 
 #### Helen Sanabria
-
 - What work did you complete last week?
 We finished Sprint 1, and each of us managed to complete the requirements we had agreed on. In my case, I worked on the features that allow users to search for other users through a search bar and interact with the feed.
 
@@ -147,7 +147,6 @@ Last week we reviewed and closed Sprint 1. We completed and delivered the MVP, a
 
 - Are you facing any problems or issues?
 We faced some issues when pushing each person’s work from their branch into the main branch because there were merge conflicts. Since multiple changes were happening in parallel, we had to spend extra time resolving compatibility problems and ensuring nothing important was overwritten. We managed to fix it through communication and careful conflict resolution.
-
 
 - What have you planned for this week?
 This week we plan to define the scope of Sprint 2, prioritize the new requirements, and distribute tasks more clearly to avoid overlapping work. We will also continue holding weekly meetings, start implementing the new sprint features, and keep the main branch stable by merging changes more frequently and resolving conflicts early.
@@ -167,6 +166,7 @@ No, so far we have been working at a good pace and everyone is attentive to the 
 - What have you planned for this week?
 Hold the weekly meeting, support my teammates if they need me to test any functionality, and start working on the deliverable.
 
+
 #### Juan José Álvarez
 - What work did you complete last week?
 Last week, we planned the sprint and organized the backlog. We also started learning about the technologies that we are going to implement in the project and reviewed how they could support the system architecture.
@@ -177,6 +177,7 @@ No, we are not facing any major problems right now. The team is working in a cle
 - What have you planned for this week?
 This week, we plan to start developing the functional requirements and begin implementing the first features of the system.
 
+
 #### Helen Sanabria
 - What work did you complete last week?
 We set up the project structure and development environment. We also reviewed the requirements with the team and helped define the acceptance criteria for the first features.
@@ -186,21 +187,19 @@ No, everything is going well. The team is working fine and the environment is st
 
 - What have you planned for this week?
 This week we will start working on the development of sprint 1 and take into account the feedback provided by the project management group.
-
 
 
 ## Weekly 7 - 07/03/2026
 
 #### Helen Sanabria
 - What work did you complete last week?
-We set up the project structure and development environment. We also reviewed the requirements with the team and helped define the acceptance criteria for the first features.
+We made the drafts of the diagrams, which still need to be refined and finalized. As a team, we also completed several of the functions established for Sprint 2, trying to do them in order so that each of us can work with the most up-to-date version of the web app at all times.
 
 - Are you facing any problems or issues?
-No, everything is going well. The team is working fine and the environment is stable.
+No, we've been working well and communicating effectively.
 
 - What have you planned for this week?
-This week we will start working on the development of sprint 1 and take into account the feedback provided by the project management group.
-
+This week I will finish the functions that correspond to me: that the user can receive friend requests, accept them, and delete friends. We will also finish deliverable 2.
 
 
 #### Viviana Arango
@@ -208,8 +207,8 @@ This week we will start working on the development of sprint 1 and take into acc
 
 - Are you facing any problems or issues?
 
-
 - What have you planned for this week?
+
 
 
 #### Juan José Álvarez
