@@ -55,6 +55,7 @@ We plan to continue filling the backlog with the remaining requirements, start d
 the code, and begin working on Delivery #1.
 <img width="709" height="371" alt="Screenshot 2026-02-12 at 12 21 09 PM" src="https://github.com/user-attachments/assets/7c18abca-555e-4497-b728-0eb925af998e" />
 
+
 ## Weekly 3 - 07/02/2026
 ##### Juan José Álvarez
 - What work did you complete last week?
@@ -79,6 +80,7 @@ We defined some requirements in the backlog. We also uploaded the activities alr
 No, honestly everything is going according to the work plan, in an organized way, following the dates and planning the next meetings.
 - What have you planned for this week?
 Continue working on the requirements, complete the weekly tasks, and start working on Deliverable 1.
+
 
 ## Weekly 4 - 15/02/2026
 
@@ -113,6 +115,7 @@ This week, we plan to finish the development of the first six functional require
 - What have you planned for this week? We plan to develop six requirements for the web app. In my case, I'm in charge of enabling users to search for friends to send friend requests and to interact with feed posts.
 
 <img width="1311" height="603" alt="IMG_6461" src="https://github.com/user-attachments/assets/9e3da7e2-658b-4796-817a-5d3314f265d2" />
+
 
 ## Weekly 5 - 21/02/2026
 #### Viviana Arango
@@ -151,6 +154,7 @@ This week we plan to define the scope of Sprint 2, prioritize the new requiremen
 
 <img width="1470" height="956" alt="Screenshot 2026-02-26 at 9 08 08 AM" src="https://github.com/user-attachments/assets/e47db20c-1a65-4e66-9fc8-8482f578bf48" />
 
+
 ## Weekly 6 - 28/02/2026
 
 #### Viviana Arango
@@ -174,12 +178,49 @@ No, we are not facing any major problems right now. The team is working in a cle
 This week, we plan to start developing the functional requirements and begin implementing the first features of the system.
 
 #### Helen Sanabria
+- What work did you complete last week?
+We set up the project structure and development environment. We also reviewed the requirements with the team and helped define the acceptance criteria for the first features.
 
+- Are you facing any problems or issues?
+No, everything is going well. The team is working fine and the environment is stable.
+
+- What have you planned for this week?
+This week we will start working on the development of sprint 1 and take into account the feedback provided by the project management group.
+
+
+
+## Weekly 7 - 07/03/2026
+
+#### Helen Sanabria
+- What work did you complete last week?
+We set up the project structure and development environment. We also reviewed the requirements with the team and helped define the acceptance criteria for the first features.
+
+- Are you facing any problems or issues?
+No, everything is going well. The team is working fine and the environment is stable.
+
+- What have you planned for this week?
+This week we will start working on the development of sprint 1 and take into account the feedback provided by the project management group.
+
+
+
+#### Viviana Arango
 - What work did you complete last week?
 
 - Are you facing any problems or issues?
 
+
 - What have you planned for this week?
+
+
+#### Juan José Álvarez
+- What work did you complete last week?
+
+
+- Are you facing any problems or issues?
+
+
+- What have you planned for this week?
+
 
 
 ***
