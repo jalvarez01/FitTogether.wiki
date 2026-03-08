@@ -204,11 +204,13 @@ This week I will finish the functions that correspond to me: that the user can r
 
 #### Viviana Arango
 - What work did you complete last week?
+I completed the development of my assigned requirements. We also made sure to hold our weekly meetings and communicate any changes to stay aligned with the updates pushed to GitHub.
 
 - Are you facing any problems or issues?
+No, so far we have been working well. Everyone is taking responsibility for their tasks and also helping other team members whenever someone needs support.
 
 - What have you planned for this week?
-
+We plan to start working on the Deliverable 2 document and prepare for the review. In addition, we will continue holding our weekly meetings and finish the development of all the requirements planned for Sprint 2.
 
 
 #### Juan José Álvarez
