@@ -215,13 +215,15 @@ We plan to start working on the Deliverable 2 document and prepare for the revie
 
 #### Juan José Álvarez
 - What work did you complete last week?
-
+We began developing additional functional requirements, focusing on implementing new features and ensuring alignment with project goals. We also coordinated as a team to plan the workflow for this sprint.
 
 - Are you facing any problems or issues?
-
+No major issues at the moment. The team is working smoothly and collaborating effectively to keep progress on track.
 
 - What have you planned for this week?
+This week, we plan to finish developing the sprint requirements, test the features we implemented, and address any minor issues or adjustments needed before the next review.
 
+<img width="1470" height="956" alt="Screenshot 2026-03-11 at 10 56 42 PM" src="https://github.com/user-attachments/assets/4201ab65-7116-45f9-8a06-cf6ec9a6af10" />
 
 
 ***
