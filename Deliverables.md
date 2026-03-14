@@ -417,6 +417,29 @@ Usability in FitTogether is defined as the degree to which users can effectively
 ### **3. Video**
 [Link to the FitTogether Video Presentation](https://www.canva.com/design/DAHBQNC1BgY/d45hQ2SD6D68none0ZkHbA/edit?utm_content=DAHBQNC1BgY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
+***
+
+# **Deliverable 2**
+## Solution Design + Functionality Preview
+
+### **1. Architecture & Data**
+#### ***1.1 Deployment Diagram***
+Insert here the photo
+
+#### ***1.2 Component Diagram***
+Insert here the photo
+
+#### ***1.3 Data model***
+Insert here the photo
+
+### **2. Mockups**
+Insert here the photos
+
+[Link to Figma Design for the FitTogether App](https://www.figma.com/design/j0yzfvh6zfmUxpDghNPiNv/FitTogether?node-id=0-1&t=4AkhPktOCoYMSPfO-1)
+
+### **3. Video**
+[Link to the FitTogether Video](https://www.canva.com/design/DAHD2k4nf14/5Ps9StjRHQehbW0t5P4K_A/edit?utm_content=DAHD2k4nf14&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 
 
 
