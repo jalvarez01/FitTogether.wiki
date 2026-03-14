@@ -431,7 +431,16 @@ Usability in FitTogether is defined as the degree to which users can effectively
 Insert here the photo
 
 ### **2. Mockups**
-Insert here the photos
+
+#### Create Profile
+![createprofile1](https://github.com/user-attachments/assets/b258d93e-42c7-4d0c-aa66-bbb8863829b9)
+![createprofile2](https://github.com/user-attachments/assets/4769550f-80ea-43b1-9c3e-eba89a8f178a)
+#### Log In
+![login](https://github.com/user-attachments/assets/56994ee7-34a1-48a9-ac16-3f4ecba9ecd9)
+#### Feed (Principal)
+![feed](https://github.com/user-attachments/assets/9c43d503-09e9-4832-b975-c008703c571d)
+#### Profile
+![profile](https://github.com/user-attachments/assets/1b3b1620-6a2f-409e-8367-83824f63e5d8)
 
 [Link to Figma Design for the FitTogether App](https://www.figma.com/design/j0yzfvh6zfmUxpDghNPiNv/FitTogether?node-id=0-1&t=4AkhPktOCoYMSPfO-1)
 
