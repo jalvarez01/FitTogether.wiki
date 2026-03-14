@@ -416,3 +416,10 @@ Usability in FitTogether is defined as the degree to which users can effectively
 
 ### **3. Video**
 [Link to the FitTogether Video Presentation](https://www.canva.com/design/DAHBQNC1BgY/d45hQ2SD6D68none0ZkHbA/edit?utm_content=DAHBQNC1BgY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+# **Deliverable 1**
+
+## Detail diagram 
+
+<img width="1470" height="956" alt="Screenshot 2026-03-13 at 6 35 50 PM" src="https://github.com/user-attachments/assets/6ec2c6e1-b4ca-4f85-a41d-be9c060da7e0" />
+
