@@ -428,8 +428,7 @@ Usability in FitTogether is defined as the degree to which users can effectively
 ![ComponentDiagram](https://github.com/user-attachments/assets/6e70cb19-378f-4f31-b6a4-1d5861576221)
 
 #### ***1.3 Data model***
-<img width="8192" height="4920" alt="User Interaction Framework-2026-03-13-183038" src="https://github.com/user-attachments/assets/f535705e-6fdc-490e-97f3-e407a3ccee0e" />
-
+![96447fa7-f34c-44ef-b15e-655a6c349d31](https://github.com/user-attachments/assets/2c985c4a-d1d3-4f12-aee8-d729fa64d3de)
 
 ### **2. Mockups**
 
