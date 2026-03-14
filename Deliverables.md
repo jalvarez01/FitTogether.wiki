@@ -421,8 +421,8 @@ Usability in FitTogether is defined as the degree to which users can effectively
 ## Solution Design + Functionality Preview
 
 ### **1. Architecture & Data**
-#### ***1.1 Deployment Diagram***
-Insert here the photo
+#### ***1.1 Detail Diagram***
+![WhatsApp Image 2026-03-13 at 18 36 09](https://github.com/user-attachments/assets/099373b0-3e91-40b4-bec9-83c2e5ff3b02)
 
 #### ***1.2 Component Diagram***
 Insert here the photo
