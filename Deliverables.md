@@ -412,8 +412,6 @@ Usability in FitTogether is defined as the degree to which users can effectively
 
     The system shall operate within the resource limitations of standard academic hosting environments. 
 
-***
-
 ### **3. Video**
 [Link to the FitTogether Video Presentation](https://www.canva.com/design/DAHBQNC1BgY/d45hQ2SD6D68none0ZkHbA/edit?utm_content=DAHBQNC1BgY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
