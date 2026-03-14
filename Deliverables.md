@@ -421,5 +421,6 @@ Usability in FitTogether is defined as the degree to which users can effectively
 
 ## Detail diagram 
 
-<img width="1470" height="956" alt="Screenshot 2026-03-13 at 6 35 50 PM" src="https://github.com/user-attachments/assets/6ec2c6e1-b4ca-4f85-a41d-be9c060da7e0" />
+<img width="8191" height="5535" alt="Client Device Integration-2026-03-13-233525" src="https://github.com/user-attachments/assets/17d4f55d-42f9-4ac7-9f8e-59c3b8a59868" />
+
 
