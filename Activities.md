@@ -36,5 +36,29 @@ FitTogether transforms fitness into a shared commitment — not a performance.
 ### Detail Diagram
 ![CamScanner 6-03-26 22 20_3](https://github.com/user-attachments/assets/f94ca051-3623-48bd-a906-9a374b69cf3a)
 
+## Elevator Pitch 2
+
+Most people don’t fail at fitness because they lack discipline — they fail because they lose consistency.
+
+We are Viviana Arango, Helen Sanabria, and Juan José Álvarez and this is FitTogether.
+
+Today’s fitness apps focus on tracking workouts, and social media encourages comparison. But neither tackles the real issue: people lack accountability or a support system that keeps them consistent over time.
+
+FitTogether is a social fitness platform designed to solve this problem. It targets people aged 15 to 60 who are comfortable using English and want to develop healthier habits.
+
+Our solution lets users share workout posts, interact with friends through likes and comments, and monitor their progress with weekly goals and streak systems. The main idea is simple: when your progress is visible and shared with trusted friends, you’re more likely to stay consistent.
+
+What makes FitTogether unique is its combination of social interaction, habit tracking, and accountability in one platform. We don’t focus on competition or unrealistic standards — we focus on consistency and support.
+
+Our value lies in transforming fitness into a shared and supportive experience, where users build habits together instead of going through the journey alone. We reduce pressure, prevent unhealthy comparisons, and replace them with motivation driven by genuine connections and consistency.
+
+So far, we’ve developed a functional MVP using Django. The platform includes user profiles, social features, workout tracking, and moderation, along with rules like daily posting limits and weekly training goals to encourage discipline.
+
+We aim to improve FitTogether continually and develop it into a comprehensive ecosystem where users don’t just track their fitness — they stay committed to it.
+
+FitTogether isn’t about performance —
+It’s about staying consistent.
+
+Thank you.
 
  
