@@ -425,7 +425,31 @@ Usability in FitTogether is defined as the degree to which users can effectively
 ![WhatsApp Image 2026-03-13 at 18 36 09](https://github.com/user-attachments/assets/099373b0-3e91-40b4-bec9-83c2e5ff3b02)
 
 #### ***1.2 Component Diagram***
-![ComponentDiagram](https://github.com/user-attachments/assets/6e70cb19-378f-4f31-b6a4-1d5861576221)
+###### _Note: The diagram has been updated to align with the guidelines provided during the review._
+
+![Component Diagram](https://github.com/user-attachments/assets/8c263852-39f6-4a78-8b15-f6c8c9eb9987)
+
+##### Description of Each Module
+
+1. Users Component
+
+Manages all user-related functionalities within the system. It is responsible for user registration, profile management, and maintaining user-specific data such as workout completion and streak tracking. This component handles the creation and retrieval of user profiles and ensures that each user’s activity history is properly stored and updated. It also supports interactions required by other components, such as providing user data to the social features.
+
+2. Social Component
+
+Handles all social interaction features of the platform. It is responsible for generating the feed, enabling user search, and managing relationships such as follows, likes, comments, and friendships. This component coordinates interactions between users and posts, allowing users to engage with content and other users. It depends on both the Users and Posts components to retrieve user information and post data required for social functionalities.
+
+3. Posts Component
+
+Manages the creation and handling of user-generated content. It is responsible for processing new posts, including validating and moderating content before it is published. This component ensures that posts comply with system rules and integrates with external services when necessary (e.g., content moderation). It provides the data required for displaying posts in the social feed.
+
+4. Database Component
+
+Provides persistent storage for all system data, including users, posts, relationships (follows, likes, friendships), comments, and workout-related information. It supports data retrieval and storage operations for all components in the system, ensuring data consistency and integrity across the application.
+
+
+***
+
 
 #### ***1.3 Data model***
 ![96447fa7-f34c-44ef-b15e-655a6c349d31](https://github.com/user-attachments/assets/2c985c4a-d1d3-4f12-aee8-d729fa64d3de)
@@ -446,7 +470,5 @@ Usability in FitTogether is defined as the degree to which users can effectively
 
 ### **3. Video**
 [Link to the FitTogether Video](https://www.canva.com/design/DAHD2k4nf14/5Ps9StjRHQehbW0t5P4K_A/edit?utm_content=DAHD2k4nf14&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-
-
 
 
