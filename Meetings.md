@@ -241,5 +241,15 @@ We should start planning our tasks more realistically, considering the time each
 - What should we stop doing?
 We should stop leaving our code implementation until the last week of the sprint. It caused unnecessary stress and made it harder to merge everything on time. Also, we need to avoid working on the same files without coordinating, because that led to compatibility issues when merging our branches into main. From now on, we'll make sure to pull the latest changes before starting to code and communicate better about who's working on what.
 
+***
 
+## Retrospective Sprint 2 - 21/03/2026
+
+- What should we continue to do?
+We should continue maintaining strong communication within the team, as it has helped us stay aligned and solve issues quickly. It’s also important to keep supporting each other and collaborating effectively, since that has improved our overall productivity. We should continue building on the progress we’ve made by staying consistent with our tasks and responsibilities. Additionally, maintaining a positive attitude has made our work environment better and more motivating. Finally, we should keep focusing on improving the quality of our project and delivering reliable results.
+
+- What should we start doing?
+
+- What should we stop doing?
+We should stop depending entirely on AI moderation services. If Gemini becomes unavailable, our application could be affected or stop working properly. We need to reduce this dependency and ensure the app continues working even if external services fail.
 
