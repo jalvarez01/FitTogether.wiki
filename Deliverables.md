@@ -423,7 +423,9 @@ Usability in FitTogether is defined as the degree to which users can effectively
 ### **1. Architecture & Data**
 #### **
 *1.1 Detail Diagram***
-<img width="1592" height="721" alt="diagrama drawio" src="https://github.com/user-attachments/assets/2cc17169-0ae6-449b-85d3-77715b18ec42" />
+
+<img width="1592" height="721" alt="diagrama drawio" src="https://github.com/user-attachments/assets/55f0f914-f2f3-4e5e-a08c-ef8929618ee1" />
+
 
 
 #### ***1.2 Component Diagram***
