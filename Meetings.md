@@ -246,9 +246,10 @@ We should stop leaving our code implementation until the last week of the sprint
 ## Retrospective Sprint 2 - 21/03/2026
 
 - What should we continue to do?
-We should continue maintaining strong communication within the team, as it has helped us stay aligned and solve issues quickly. It’s also important to keep supporting each other and collaborating effectively, since that has improved our overall productivity. We should continue building on the progress we’ve made by staying consistent with our tasks and responsibilities. Additionally, maintaining a positive attitude has made our work environment better and more motivating. Finally, we should keep focusing on improving the quality of our project and delivering reliable results.
+We should continue maintaining clear communication and supporting each other as a team. We should also keep being consistent with our work and building on what we’ve achieved so far. Finally, we should continue focusing on improving the quality of our project.
 
 - What should we start doing?
+We should start paying closer attention to what other team members are doing in order to ensure the overall quality of our work as a team. We also need to be careful when working on our requirements, making sure that what we do does not negatively affect what is already working.
 
 - What should we stop doing?
 We should stop depending entirely on AI moderation services. If Gemini becomes unavailable, our application could be affected or stop working properly. We need to reduce this dependency and ensure the app continues working even if external services fail.
