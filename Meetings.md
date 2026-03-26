@@ -119,6 +119,7 @@ This week, we plan to finish the development of the first six functional require
 
 
 ## Weekly 5 - 21/02/2026
+
 #### Viviana Arango
 - What work did you complete last week?
 We completed the development of the MVP for the first sprint. This included implementing the core functionalities and ensuring that the main user flow was working properly.
@@ -225,6 +226,39 @@ This week, we plan to finish developing the sprint requirements, test the featur
 
 <img width="1470" height="956" alt="Screenshot 2026-03-11 at 10 56 42 PM" src="https://github.com/user-attachments/assets/4201ab65-7116-45f9-8a06-cf6ec9a6af10" />
 
+## Weekly 8 - 14/03/2026
+
+#### Juan José Álvarez
+- What work did you complete last week?
+- Are you facing any problems or issues?
+- What have you planned for this week?
+
+#### Viviana Arango
+- What work did you complete last week?
+- Are you facing any problems or issues?
+- What have you planned for this week?
+
+#### Helen Sanabria
+- What work did you complete last week?
+- Are you facing any problems or issues?
+- What have you planned for this week?
+
+## Weekly 9 - 21/03/2026
+
+#### Juan José Álvarez
+- What work did you complete last week?
+- Are you facing any problems or issues?
+- What have you planned for this week?
+
+#### Viviana Arango
+- What work did you complete last week?
+- Are you facing any problems or issues?
+- What have you planned for this week?
+
+#### Helen Sanabria
+- What work did you complete last week?
+- Are you facing any problems or issues?
+- What have you planned for this week?
 
 ***
 
