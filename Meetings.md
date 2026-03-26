@@ -230,8 +230,13 @@ This week, we plan to finish developing the sprint requirements, test the featur
 
 #### Juan José Álvarez
 - What work did you complete last week?
+Last week, we completed the implementation of the main project requirements, focusing on finalizing the core functionalities and ensuring that all features were properly integrated within the system.
+
 - Are you facing any problems or issues?
+At the moment, we are not facing any major problems. The development process has been stable, and the system is working as expected.
+
 - What have you planned for this week?
+For this week, we plan to refine and polish the application, improving details and overall user experience, and prepare everything for the presentation of the final sprint.
 
 #### Viviana Arango
 - What work did you complete last week?
@@ -247,8 +252,13 @@ This week, we plan to finish developing the sprint requirements, test the featur
 
 #### Juan José Álvarez
 - What work did you complete last week?
+Last week, we completed all the sprint tasks and delivered all the required components of the project, ensuring that the implemented features were working correctly.
+
 - Are you facing any problems or issues?
+We encountered a minor issue related to the diagrams, specifically with the detailed diagram, which had some inaccuracies. However, it was identified and can be corrected without a major impact.
+
 - What have you planned for this week?
+For this week, we plan to begin Sprint 3, focusing on the next set of features and continuing the development of the project.
 
 #### Viviana Arango
 - What work did you complete last week?
