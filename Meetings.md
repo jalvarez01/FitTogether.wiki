@@ -226,6 +226,7 @@ This week, we plan to finish developing the sprint requirements, test the featur
 
 <img width="1470" height="956" alt="Screenshot 2026-03-11 at 10 56 42 PM" src="https://github.com/user-attachments/assets/4201ab65-7116-45f9-8a06-cf6ec9a6af10" />
 
+
 ## Weekly 8 - 14/03/2026
 
 #### Juan José Álvarez
@@ -238,15 +239,23 @@ At the moment, we are not facing any major problems. The development process has
 - What have you planned for this week?
 For this week, we plan to refine and polish the application, improving details and overall user experience, and prepare everything for the presentation of the final sprint.
 
+
+#### Helen Sanabria
+-What work did you complete last week?
+I completed the Data Model diagram, ensuring it accurately represents the structure and relationships of the system.
+
+-Are you facing any problems or issues?
+No, everything went smoothly and the diagram was approved without issues.
+
+-What have you planned for this week?
+This week I will work on implementing the functionality that allows users to accept or deny follow requests, as well as delete friends.
+
+
 #### Viviana Arango
 - What work did you complete last week?
 - Are you facing any problems or issues?
 - What have you planned for this week?
 
-#### Helen Sanabria
-- What work did you complete last week?
-- Are you facing any problems or issues?
-- What have you planned for this week?
 
 ## Weekly 9 - 21/03/2026
 
@@ -260,15 +269,23 @@ We encountered a minor issue related to the diagrams, specifically with the deta
 - What have you planned for this week?
 For this week, we plan to begin Sprint 3, focusing on the next set of features and continuing the development of the project.
 
+
+#### Helen Sanabria
+-What work did you complete last week?
+I finished implementing the features that allow users to accept or deny follow requests and delete friends. All functionalities are working correctly.
+
+-Are you facing any problems or issues?
+No, there were no major issues during development.
+
+-What have you planned for this week?
+This week I will begin Sprint 3 and continue working on the next assigned features.
+
+
 #### Viviana Arango
 - What work did you complete last week?
 - Are you facing any problems or issues?
 - What have you planned for this week?
 
-#### Helen Sanabria
-- What work did you complete last week?
-- Are you facing any problems or issues?
-- What have you planned for this week?
 
 ***
 
