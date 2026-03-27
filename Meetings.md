@@ -276,13 +276,13 @@ For this week, we plan to begin Sprint 3, focusing on the next set of features a
 
 
 #### Helen Sanabria
--What work did you complete last week?
+- What work did you complete last week?
 I finished implementing the features that allow users to accept or deny follow requests and delete friends. All functionalities are working correctly.
 
--Are you facing any problems or issues?
+- Are you facing any problems or issues?
 No, there were no major issues during development.
 
--What have you planned for this week?
+- What have you planned for this week?
 This week I will begin Sprint 3 and continue working on the next assigned features.
 
 
