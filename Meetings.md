@@ -241,20 +241,25 @@ For this week, we plan to refine and polish the application, improving details a
 
 
 #### Helen Sanabria
--What work did you complete last week?
+- What work did you complete last week?
 I completed the Data Model diagram, ensuring it accurately represents the structure and relationships of the system.
 
--Are you facing any problems or issues?
+- Are you facing any problems or issues?
 No, everything went smoothly and the diagram was approved without issues.
 
--What have you planned for this week?
+- What have you planned for this week?
 This week I will work on implementing the functionality that allows users to accept or deny follow requests, as well as delete friends.
 
 
 #### Viviana Arango
 - What work did you complete last week?
+I mainly made sure that as each team member implemented their requirements, nothing that was already working got broken, since I had already completed my requirements the previous week. Additionally, outside of my assigned requirements, I improved the post restriction feature so that it aligns with the user’s number of training days.
+
 - Are you facing any problems or issues?
+No, so far we’ve been communicating well about our progress and supporting each other whenever questions come up.
+
 - What have you planned for this week?
+Continue working on Deliverable 2, finalize remaining details before the review, and complete the component diagram.
 
 
 ## Weekly 9 - 21/03/2026
@@ -283,8 +288,13 @@ This week I will begin Sprint 3 and continue working on the next assigned featur
 
 #### Viviana Arango
 - What work did you complete last week?
+I worked on refining details to ensure the requirements were properly implemented. Specifically, I developed the streak feature so it works globally across all screens instead of having to implement it manually on each one, and I also created the component diagram.
+
 - Are you facing any problems or issues?
+No, there are no relevant issues. Everything planned for the sprint was completed on time.
+
 - What have you planned for this week?
+After the review, we will start the planning phase and define which requirements we will work on for the next sprint.
 
 
 ***
@@ -304,7 +314,7 @@ We should stop leaving our code implementation until the last week of the sprint
 
 ***
 
-## Retrospective Sprint 2 - 21/03/2026
+## Retrospective Sprint 2 - 20/03/2026
 
 - What should we continue to do?
 We should continue maintaining clear communication and supporting each other as a team. We should also keep being consistent with our work and building on what we’ve achieved so far. Finally, we should continue focusing on improving the quality of our project.
