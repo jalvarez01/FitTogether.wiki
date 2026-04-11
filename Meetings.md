@@ -297,6 +297,72 @@ No, there are no relevant issues. Everything planned for the sprint was complete
 After the review, we will start the planning phase and define which requirements we will work on for the next sprint.
 
 
+## Weekly 10 - 28/03/2026
+
+#### Helen Sanabria
+- What work did you complete last week?
+During this week, I continued working on Sprint 3 requirements. Specifically, I focused on the feature that allows users to view and edit their profile, including adding a personal description and updating their profile picture. The backend logic and the initial UI structure for this feature have been set up.
+
+- Are you facing any problems or issues?
+No major issues so far. I'm still exploring the best way to handle image uploads and storage, but nothing blocking.
+
+- What have you planned for this week?
+I plan to finalize the profile editing feature, ensuring that the description and profile picture are correctly saved and displayed. 
+
+#### Juan José Álvarez
+- What work did you complete last week?
+
+
+- Are you facing any problems or issues?
+
+
+- What have you planned for this week?
+
+
+#### Viviana Arango
+- What work did you complete last week?
+
+
+- Are you facing any problems or issues?
+
+
+- What have you planned for this week?
+
+
+
+## Weekly 11 - 11/04/2026
+
+#### Helen Sanabria
+- What work did you complete last week?
+This week we completed the peer evaluation for the other team. Additionally, I worked on the visual identity of our web application: I helped create the logo, define the slogan, and choose the color palette. These elements will be used to give a consistent look and feel to the frontend.
+
+- Are you facing any problems or issues?
+No, so far we’ve been communicating well about our progress and supporting each other whenever questions come up.
+
+- What have you planned for this week?
+I will continue with the profile editing feature from Sprint 3, integrating the new visual identity (logo, colors, slogan) into the user interface. I also plan to start testing the profile picture upload functionality.
+
+#### Juan José Álvarez
+- What work did you complete last week?
+
+
+- Are you facing any problems or issues?
+
+
+- What have you planned for this week?
+
+
+#### Viviana Arango
+- What work did you complete last week?
+
+
+- Are you facing any problems or issues?
+
+
+- What have you planned for this week?
+
+
+
 ***
 
 # Retrospectives
