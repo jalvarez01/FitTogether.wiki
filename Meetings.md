@@ -320,14 +320,15 @@ I plan to finalize the profile editing feature, ensuring that the description an
 
 
 #### Viviana Arango
-- What work did you complete last week?
 
+- What work did you complete last week?
+Last week we were planning the requirements for sprint 3. I also finalized some details of a requirement that resets the streak when the user does not meet their weekly training days, since it was already partially developed in the previous sprint.
 
 - Are you facing any problems or issues?
-
+No, at the moment we are working with good communication and staying on track with the deadlines.
 
 - What have you planned for this week?
-
+This week I plan to work on the sprint 3 requirements related to user reminders and allowing users to edit their profile.
 
 
 ## Weekly 11 - 11/04/2026
