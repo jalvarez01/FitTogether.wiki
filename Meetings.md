@@ -354,13 +354,13 @@ I will continue with the profile editing feature from Sprint 3, integrating the 
 
 #### Viviana Arango
 - What work did you complete last week?
-
+Last week was a break week, so I did not work on any project requirements.
 
 - Are you facing any problems or issues?
-
+No, at the moment we are working with good communication and staying on track with the deadlines.
 
 - What have you planned for this week?
-
+This week I plan to develop the requirements for sprint 3 and prepare with the team for the delivery.
 
 
 ***
