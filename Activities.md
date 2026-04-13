@@ -61,4 +61,20 @@ It’s about staying consistent.
 
 Thank you.
 
+## FitTogether Visual Identity
+
+### **Logo**
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/60723baa-4ebf-420e-9c2a-6fe37958ff58" width="300" style="border-radius: 12px;" />
+</p>
+
+### **Slogan**
+<p align="center">
+  <strong>FitTogether</strong><br>
+  <em>Built to last, built to share.</em>
+</p>
+
+### **Color Palette**
+
+
  
