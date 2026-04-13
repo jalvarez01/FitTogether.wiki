@@ -56,8 +56,7 @@ So far, we’ve developed a functional MVP using Django. The platform includes u
 
 We aim to improve FitTogether continually and develop it into a comprehensive ecosystem where users don’t just track their fitness — they stay committed to it.
 
-FitTogether isn’t about performance —
-It’s about staying consistent.
+FitTogether isn’t about performance — It’s about staying consistent.
 
 Thank you.
 
@@ -76,5 +75,15 @@ Thank you.
 
 ### **Color Palette**
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c412f00d-75b6-47c3-807e-16b8a7b104f9" width="200" style="border-radius: 12px; margin: 5px;"/>
+  <img src="https://github.com/user-attachments/assets/40480752-2212-48f5-a9bd-73780d5f52e9" width="200" style="border-radius: 12px; margin: 5px;"/>
+  <img src="https://github.com/user-attachments/assets/33c1869c-629d-4f6d-99c1-e4b39c76e295" width="200" style="border-radius: 12px; margin: 5px;"/>
+</p>
 
- 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/03e20d20-7caa-4b79-82fb-a3fec32be69c" width="200" style="border-radius: 12px; margin: 5px;"/>
+  <img src="https://github.com/user-attachments/assets/64cede0f-4a82-42fb-b689-21f1e79d4bc4" width="200" style="border-radius: 12px; margin: 5px;"/>
+  <img src="https://github.com/user-attachments/assets/0b7d48ff-5847-4e42-abce-b3f7075431a4" width="200" style="border-radius: 12px; margin: 5px;"/>
+</p>
+
