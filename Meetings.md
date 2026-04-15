@@ -381,8 +381,7 @@ We should start planning our tasks more realistically, considering the time each
 - What should we stop doing?
 We should stop leaving our code implementation until the last week of the sprint. It caused unnecessary stress and made it harder to merge everything on time. Also, we need to avoid working on the same files without coordinating, because that led to compatibility issues when merging our branches into main. From now on, we'll make sure to pull the latest changes before starting to code and communicate better about who's working on what.
 
-<img width="1470" height="923" alt="Screenshot 2026-04-14 at 11 12 24 PM" src="https://github.com/user-attachments/assets/c6bc3201-83a4-481d-b281-2a2ef701f021" />
-
+<img width="907" height="401" alt="imagen" src="https://github.com/user-attachments/assets/3743f1e5-8235-482f-94bf-a00e38a90621" />
 
 ***
 
