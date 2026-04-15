@@ -311,12 +311,13 @@ I plan to finalize the profile editing feature, ensuring that the description an
 
 #### Juan José Álvarez
 - What work did you complete last week?
-
+Last week, I worked on Sprint 3 features, focusing on the user profile functionality, including updating the bio and profile picture.
 
 - Are you facing any problems or issues?
-
+No major issues. I’m still refining image upload handling, but nothing is blocking.
 
 - What have you planned for this week?
+I plan to finalize the profile editing feature and ensure everything is properly saved and displayed.
 
 
 #### Viviana Arango
@@ -345,12 +346,13 @@ I will continue with the profile editing feature from Sprint 3, integrating the 
 
 #### Juan José Álvarez
 - What work did you complete last week?
-
+Last week, I participated in the peer evaluation process and helped define the application's visual identity, including the logo, slogan, and color scheme.
 
 - Are you facing any problems or issues?
-
+No major issues. The team communication has been smooth and collaborative.
 
 - What have you planned for this week?
+I plan to continue working on the profile editing feature and integrate the visual identity into the frontend, as well as start testing the profile picture upload functionality.
 
 
 #### Viviana Arango
