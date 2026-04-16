@@ -319,7 +319,6 @@ No major issues. I’m still refining image upload handling, but nothing is bloc
 - What have you planned for this week?
 I plan to finalize the profile editing feature and ensure everything is properly saved and displayed.
 
-
 #### Viviana Arango
 
 - What work did you complete last week?
@@ -330,6 +329,8 @@ No, at the moment we are working with good communication and staying on track wi
 
 - What have you planned for this week?
 This week I plan to work on the sprint 3 requirements related to user reminders and allowing users to edit their profile.
+
+<img width="907" height="401" alt="evidence" src="https://github.com/user-attachments/assets/090693fe-5aa6-4387-9977-55d2d8a56dd3" />
 
 
 ## Weekly 11 - 11/04/2026
