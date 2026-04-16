@@ -64,7 +64,7 @@ Thank you.
 
 ### **Logo**
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/60723baa-4ebf-420e-9c2a-6fe37958ff58" width="300" style="border-radius: 12px;" />
+  <img src="https://github.com/user-attachments/assets/c8fbc722-713b-4f1d-95de-8bbe845a42f1" width="400" style="border-radius: 12px;" />
 </p>
 
 ### **Slogan**
