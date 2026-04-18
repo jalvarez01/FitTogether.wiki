@@ -474,4 +474,74 @@ Provides persistent storage for all system data, including users, posts, relatio
 ### **3. Video**
 [Link to the FitTogether Video](https://www.canva.com/design/DAHD2k4nf14/5Ps9StjRHQehbW0t5P4K_A/edit?utm_content=DAHD2k4nf14&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
+***
+
+
+# **Deliverable 3**
+## MVP
+
+### **1. Architecture & Data**
+#### ***1.1 Detail Diagram***
+
+<img width="1592" height="721" alt="diagrama drawio" src="https://github.com/user-attachments/assets/55f0f914-f2f3-4e5e-a08c-ef8929618ee1" />
+
+
+
+#### ***1.2 Component Diagram***
+###### _Note: The diagram has been updated to align with the guidelines provided during the review._
+
+![Component Diagram](https://github.com/user-attachments/assets/8c263852-39f6-4a78-8b15-f6c8c9eb9987)
+
+##### Description of Each Module
+
+1. Users Component
+
+Manages all user-related functionalities within the system. It is responsible for user registration, profile management, and maintaining user-specific data such as workout completion and streak tracking. This component handles the creation and retrieval of user profiles and ensures that each user’s activity history is properly stored and updated. It also supports interactions required by other components, such as providing user data to the social features.
+
+2. Social Component
+
+Handles all social interaction features of the platform. It is responsible for generating the feed, enabling user search, and managing relationships such as follows, likes, comments, and friendships. This component coordinates interactions between users and posts, allowing users to engage with content and other users. It depends on both the Users and Posts components to retrieve user information and post data required for social functionalities.
+
+3. Posts Component
+
+Manages the creation and handling of user-generated content. It is responsible for processing new posts, including validating and moderating content before it is published. This component ensures that posts comply with system rules and integrates with external services when necessary (e.g., content moderation). It provides the data required for displaying posts in the social feed.
+
+4. Database Component
+
+Provides persistent storage for all system data, including users, posts, relationships (follows, likes, friendships), comments, and workout-related information. It supports data retrieval and storage operations for all components in the system, ensuring data consistency and integrity across the application.
+
+
+***
+
+
+#### ***1.3 Data model***
+![96447fa7-f34c-44ef-b15e-655a6c349d31](https://github.com/user-attachments/assets/2c985c4a-d1d3-4f12-aee8-d729fa64d3de)
+
+### **2. Corporate Image**
+
+### Logo
+
+### Slogan
+
+### Color Palette
+
+#### Create Profile
+![createprofile1](https://github.com/user-attachments/assets/b258d93e-42c7-4d0c-aa66-bbb8863829b9)
+![createprofile2](https://github.com/user-attachments/assets/4769550f-80ea-43b1-9c3e-eba89a8f178a)
+#### Log In
+![login](https://github.com/user-attachments/assets/56994ee7-34a1-48a9-ac16-3f4ecba9ecd9)
+#### Feed (Principal)
+![feed](https://github.com/user-attachments/assets/3d47a0d1-7f16-46ad-9c97-0975ed8f9778)
+#### Profile
+![profile](https://github.com/user-attachments/assets/1a214d68-dd46-47a0-95bc-1faa879ba6c0)
+#### Settings
+![settings](https://github.com/user-attachments/assets/dd2b881e-04ed-4b9c-8273-d8059d9af18c)
+#### Friends
+![friends](https://github.com/user-attachments/assets/aa83505b-b8b1-462a-b035-102afd81c70d)
+
+[Link to Figma Design for the FitTogether App](https://www.figma.com/design/j0yzfvh6zfmUxpDghNPiNv/FitTogether?node-id=0-1&t=4AkhPktOCoYMSPfO-1)
+
+### **3. Video**
+
+
 
