@@ -519,11 +519,30 @@ Provides persistent storage for all system data, including users, posts, relatio
 
 ### **2. Corporate Image**
 
-### Logo
+#### **Logo**
+<p align="center">
+<img width="400" height="150" alt="fit_together_4k" src="https://github.com/user-attachments/assets/7727b038-9a8c-42dc-9de5-f3b35aa2c9fe" />
+</p>
 
-### Slogan
+#### **Slogan**
+<p align="center">
+  <strong>FitTogether</strong><br>
+  <em>Built to last, built to share.</em>
+</p>
 
-### Color Palette
+#### **Color Palette**
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c412f00d-75b6-47c3-807e-16b8a7b104f9" width="200" style="border-radius: 12px; margin: 5px;"/>
+  <img src="https://github.com/user-attachments/assets/40480752-2212-48f5-a9bd-73780d5f52e9" width="200" style="border-radius: 12px; margin: 5px;"/>
+  <img src="https://github.com/user-attachments/assets/33c1869c-629d-4f6d-99c1-e4b39c76e295" width="200" style="border-radius: 12px; margin: 5px;"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/03e20d20-7caa-4b79-82fb-a3fec32be69c" width="200" style="border-radius: 12px; margin: 5px;"/>
+  <img src="https://github.com/user-attachments/assets/64cede0f-4a82-42fb-b689-21f1e79d4bc4" width="200" style="border-radius: 12px; margin: 5px;"/>
+  <img src="https://github.com/user-attachments/assets/0b7d48ff-5847-4e42-abce-b3f7075431a4" width="200" style="border-radius: 12px; margin: 5px;"/>
+</p>
 
 #### Create Profile
 ![createprofile1](https://github.com/user-attachments/assets/b258d93e-42c7-4d0c-aa66-bbb8863829b9)
@@ -542,6 +561,7 @@ Provides persistent storage for all system data, including users, posts, relatio
 [Link to Figma Design for the FitTogether App](https://www.figma.com/design/j0yzfvh6zfmUxpDghNPiNv/FitTogether?node-id=0-1&t=4AkhPktOCoYMSPfO-1)
 
 ### **3. Video**
+[Link to the video](https://canva.link/6wvqjufaij71e3m)
 
 
 
