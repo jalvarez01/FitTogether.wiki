@@ -87,3 +87,15 @@ Thank you.
   <img src="https://github.com/user-attachments/assets/0b7d48ff-5847-4e42-abce-b3f7075431a4" width="200" style="border-radius: 12px; margin: 5px;"/>
 </p>
 
+# Elevator Pitch 3
+
+Most people don't quit the gym because they can't do it. They quit because they lose consistency — and they lose consistency because they're doing it alone.
+We are Viviana Arango, Helen Sanabria, and Juan José Álvarez, and this is FitTogether.
+Right now, fitness apps track your calories and your reps, but they don't care whether you show up next week. Social media is worse — it turns fitness into a performance where you're constantly comparing yourself to strangers. Neither one gives you what actually keeps people going: real accountability from people who know you.
+FitTogether is a social fitness platform built around one idea — your progress should be shared with friends, not broadcasted to the world. Users share workout posts, interact through likes and comments, and track their consistency with weekly goals and streaks. When your friends can see whether you showed up this week, you're far more likely to actually show up.
+What makes FitTogether different is that we're not building another tracking app or another social network. We sit in the middle: social interaction, habit tracking, and accountability in one place, without the pressure of public performance or unrealistic standards.
+We've already built a working MVP. The platform includes user profiles, a social feed with moderation, friend systems, workout tracking, and built-in rules like one post per day and weekly training goals — all designed to reinforce discipline through structure, not pressure.
+FitTogether turns fitness into a shared commitment. Not a competition, not a performance — just people keeping each other consistent.
+Thank you.
+
+
