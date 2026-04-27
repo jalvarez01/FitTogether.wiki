@@ -445,8 +445,8 @@ We should stop depending entirely on AI moderation services. If Gemini becomes u
 
 ## Retrospective Sprint 3 - 17/04/2026
 
-- What should we continue to do?
+- What should we continue to do? We should continue with our structured sprint planning and clear definition of requirements before development starts. This helped the team stay aligned and reduced confusion during implementation. We should also continue using automated testing and continuous reprocessing (such as moderation re-checks), as they have improved reliability and helped us catch issues early. Additionally, maintaining fast iteration and frequent commits proved effective for progress.
 
-- What should we start doing?
+- What should we start doing? We should start improving our handling of external dependencies, especially APIs. Implementing better fallback strategies, retry mechanisms, and monitoring (e.g., for rate limits or API failures) would make the system more robust. We should also begin documenting key decisions and technical flows more clearly, particularly around moderation logic and background processes. Finally, introducing a more formal task breakdown (smaller, well-defined tasks) would improve development speed and clarity.
 
-- What should we stop doing?
+- What should we stop doing? We should stop relying on quick fixes when dealing with critical components like API integration or environment configuration, as this led to repeated issues (e.g., API key handling and pending states). We should also avoid making changes without verifying their impact across the system, since this caused errors like missing functions or broken flows. Lastly, we should reduce redundant retries when the API is failing (e.g., repeated 429 calls) and instead handle those cases more intelligently.
