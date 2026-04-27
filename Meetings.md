@@ -380,8 +380,11 @@ I will implement the profile features: delete profile picture, add profile descr
 
 #### Juan José Álvarez
 - What work did you complete last week?
+Last week, we successfully delivered Deliverable 3. This included finalizing the required features, testing the core functionalities, and ensuring everything met the project requirements before submission.
 - Are you facing any problems or issues?
+We encountered an issue with the Gemini API key, which was affecting our progress. However, we resolved it by switching to the OpenAI API, and the system is now working properly without any major blockers.
 - What have you planned for this week?
+This week, we plan to start organizing the next phase of the project. Our focus will be on planning upcoming features, defining priorities, and preparing the structure for future development.
 
 #### Viviana Arango
 - What work did you complete last week?
@@ -400,8 +403,11 @@ I will help integrate the visual identity (logo, colors, slogan) into the fronte
 
 #### Juan José Álvarez
 - What work did you complete last week?
+Last week, we focused on planning the sprint. We defined the sprint configuration, clarified the requirements, and aligned the team on the objectives and scope to ensure a smooth development phase.
 - Are you facing any problems or issues?
+No, everything is running smoothly at the moment. There are no major issues affecting our progress.
 - What have you planned for this week?
+This week, we will begin developing the functional requirements defined for the sprint. The goal is to start implementation and make steady progress on the core features.
 
 #### Viviana Arango
 - What work did you complete last week?
