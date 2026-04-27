@@ -372,8 +372,11 @@ This week I plan to develop the requirements for sprint 3 and prepare with the t
 
 #### Helen Sanabria
 - What work did you complete last week?
+I focused on planning for Sprint 3 and contributed to the completion and delivery of Deliverable 3.
 - Are you facing any problems or issues?
+No, the team is coordinating well and we are on track.
 - What have you planned for this week?
+I will implement the profile features: delete profile picture, add profile description, and view friend profile.
 
 #### Juan José Álvarez
 - What work did you complete last week?
@@ -389,8 +392,11 @@ This week I plan to develop the requirements for sprint 3 and prepare with the t
 
 #### Helen Sanabria
 - What work did you complete last week?
+I finished all my assigned requirements: FR22 C (delete profile picture), FR23 C (add profile description), and FR20 S (view friend profile).
 - Are you facing any problems or issues?
+No, everything is working as expected and the features are ready.
 - What have you planned for this week?
+I will help integrate the visual identity (logo, colors, slogan) into the frontend and support any pending testing.
 
 #### Juan José Álvarez
 - What work did you complete last week?
