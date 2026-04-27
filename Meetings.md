@@ -368,6 +368,40 @@ This week I plan to develop the requirements for sprint 3 and prepare with the t
 
 <img width="907" height="401" alt="imagen" src="https://github.com/user-attachments/assets/3743f1e5-8235-482f-94bf-a00e38a90621" />
 
+## Weekly 12 - 18/04/2026
+
+#### Helen Sanabria
+- What work did you complete last week?
+- Are you facing any problems or issues?
+- What have you planned for this week?
+
+#### Juan José Álvarez
+- What work did you complete last week?
+- Are you facing any problems or issues?
+- What have you planned for this week?
+
+#### Viviana Arango
+- What work did you complete last week?
+- Are you facing any problems or issues?
+- What have you planned for this week?
+
+## Weekly 13 - 25/04/2026
+
+#### Helen Sanabria
+- What work did you complete last week?
+- Are you facing any problems or issues?
+- What have you planned for this week?
+
+#### Juan José Álvarez
+- What work did you complete last week?
+- Are you facing any problems or issues?
+- What have you planned for this week?
+
+#### Viviana Arango
+- What work did you complete last week?
+- Are you facing any problems or issues?
+- What have you planned for this week?
+
 ***
 
 # Retrospectives
@@ -397,3 +431,10 @@ We should start paying closer attention to what other team members are doing in 
 - What should we stop doing?
 We should stop depending entirely on AI moderation services. If Gemini becomes unavailable, our application could be affected or stop working properly. We need to reduce this dependency and ensure the app continues working even if external services fail.
 
+## Retrospective Sprint 3 - 17/04/2026
+
+- What should we continue to do?
+
+- What should we start doing?
+
+- What should we stop doing?
