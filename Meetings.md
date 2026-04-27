@@ -388,8 +388,11 @@ This week, we plan to start organizing the next phase of the project. Our focus 
 
 #### Viviana Arango
 - What work did you complete last week?
+I completed the development of the sprint requirements. Additionally, we prepared Delivery 3 with all the required sections, including the app’s visual identity.
 - Are you facing any problems or issues?
+We had an issue with message moderation in the app, which we fixed by changing the AI we were using, and now it works properly. Other than that, we haven’t had any additional problems, as there is good communication within the team.
 - What have you planned for this week?
+We planned what we are going to develop for the next sprint, taking into account the priorities of each requirement and the delivery timeline.
 
 ## Weekly 13 - 25/04/2026
 
@@ -411,8 +414,11 @@ This week, we will begin developing the functional requirements defined for the 
 
 #### Viviana Arango
 - What work did you complete last week?
+Last week, we were planning and deciding what we will do for the next sprint, as well as what we are going to develop to make the app feel more integrated.
 - Are you facing any problems or issues?
+No, at the moment we are all aligned and working according to the plan.
 - What have you planned for this week?
+Start developing the sprint 4 requirements, such as allowing users to upload videos as posts and enabling feed post filtering.
 
 ***
 
