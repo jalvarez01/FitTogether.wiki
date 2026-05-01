@@ -490,8 +490,9 @@ Provides persistent storage for all system data, including users, posts, relatio
 #### ***1.2 Component Diagram***
 ###### _Note: The diagram has been updated to align with the guidelines provided during the review._
 
-![Component Diagram](https://github.com/user-attachments/assets/8c263852-39f6-4a78-8b15-f6c8c9eb9987)
+![Component Diagram](https://github.com/user-attachments/assets/1bb8c096-6d35-4128-b61e-fc91efac98a3)
 
+[Link To Diagrams](https://drive.google.com/file/d/1zUyUvKNzP0d2yyc1crxdkjpaAYrV0sX5/view?usp=sharing)
 ##### Description of Each Module
 
 1. Users Component
