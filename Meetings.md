@@ -368,6 +368,7 @@ This week I plan to develop the requirements for sprint 3 and prepare with the t
 
 <img width="907" height="401" alt="imagen" src="https://github.com/user-attachments/assets/3743f1e5-8235-482f-94bf-a00e38a90621" />
 
+
 ## Weekly 12 - 18/04/2026
 
 #### Helen Sanabria
@@ -393,6 +394,7 @@ I completed the development of the sprint requirements. Additionally, we prepare
 We had an issue with message moderation in the app, which we fixed by changing the AI we were using, and now it works properly. Other than that, we haven’t had any additional problems, as there is good communication within the team.
 - What have you planned for this week?
 We planned what we are going to develop for the next sprint, taking into account the priorities of each requirement and the delivery timeline.
+
 
 ## Weekly 13 - 25/04/2026
 
@@ -434,6 +436,32 @@ We should start planning our tasks more realistically, considering the time each
 
 - What should we stop doing?
 We should stop leaving our code implementation until the last week of the sprint. It caused unnecessary stress and made it harder to merge everything on time. Also, we need to avoid working on the same files without coordinating, because that led to compatibility issues when merging our branches into main. From now on, we'll make sure to pull the latest changes before starting to code and communicate better about who's working on what.
+
+
+## Weekly 14 - 02/05/2026
+
+#### Helen Sanabria
+- What work did you complete last week?
+I completed the correction of the Data Model based on the feedback and indications given by the professor in class. All the required changes were applied to align the model with the expected structure and relationships.
+- Are you facing any problems or issues?
+No, everything is working as expected and the features are ready.
+- What have you planned for this week?
+This week we are planning to organize the tasks for Sprint 4. We will review the backlog, define priorities, and assign responsibilities to start the next development cycle.
+
+#### Juan José Álvarez
+- What work did you complete last week?
+
+- Are you facing any problems or issues?
+
+- What have you planned for this week?
+
+
+#### Viviana Arango
+- What work did you complete last week?
+
+- Are you facing any problems or issues?
+
+- What have you planned for this week?
 
 
 ***
