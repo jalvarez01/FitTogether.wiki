@@ -422,22 +422,6 @@ No, at the moment we are all aligned and working according to the plan.
 - What have you planned for this week?
 Start developing the sprint 4 requirements, such as allowing users to upload videos as posts and enabling feed post filtering.
 
-***
-
-# Retrospectives
-
-## Retrospective Sprint 1 - 20/02/2026
-
-- What should we continue to do?
-We should continue communicating clearly, expressing our ideas respectfully, and remaining open to others' perspectives in order to reach agreements and achieve the best possible version of the project. We should also keep completing our assigned tasks and requirements on time, while staying aligned as a team to maintain a shared vision of the final product we aim to deliver.
-
-- What should we start doing?
-We should start planning our tasks more realistically, considering the time each requirement really takes. We also need to start testing our code locally before pushing it, to catch errors earlier and avoid breaking things for others. Another thing we should start doing is having quick check-ins during the week, not just at the end, so we can spot problems early and help each other out if someone gets stuck. This way, we can keep everything on track and avoid last-minute chaos.
-
-- What should we stop doing?
-We should stop leaving our code implementation until the last week of the sprint. It caused unnecessary stress and made it harder to merge everything on time. Also, we need to avoid working on the same files without coordinating, because that led to compatibility issues when merging our branches into main. From now on, we'll make sure to pull the latest changes before starting to code and communicate better about who's working on what.
-
-
 ## Weekly 14 - 02/05/2026
 
 #### Helen Sanabria
@@ -458,11 +442,26 @@ This week we are planning to organize the tasks for Sprint 4. We will review the
 
 #### Viviana Arango
 - What work did you complete last week?
-
+I made the corrections to the component diagram based on the feedback provided by the professor. Additionally, we defined the requirements to work on for Sprint 4 and how we are going to develop them.
 - Are you facing any problems or issues?
-
+No, we have actually been working well. There is good communication, and we are meeting all the project requirements on time.
 - What have you planned for this week?
+To start developing the last two requirements assigned to me. Additionally, to refine details so that the web application works optimally.
 
+***
+
+# Retrospectives
+
+## Retrospective Sprint 1 - 20/02/2026
+
+- What should we continue to do?
+We should continue communicating clearly, expressing our ideas respectfully, and remaining open to others' perspectives in order to reach agreements and achieve the best possible version of the project. We should also keep completing our assigned tasks and requirements on time, while staying aligned as a team to maintain a shared vision of the final product we aim to deliver.
+
+- What should we start doing?
+We should start planning our tasks more realistically, considering the time each requirement really takes. We also need to start testing our code locally before pushing it, to catch errors earlier and avoid breaking things for others. Another thing we should start doing is having quick check-ins during the week, not just at the end, so we can spot problems early and help each other out if someone gets stuck. This way, we can keep everything on track and avoid last-minute chaos.
+
+- What should we stop doing?
+We should stop leaving our code implementation until the last week of the sprint. It caused unnecessary stress and made it harder to merge everything on time. Also, we need to avoid working on the same files without coordinating, because that led to compatibility issues when merging our branches into main. From now on, we'll make sure to pull the latest changes before starting to code and communicate better about who's working on what.
 
 ***
 
