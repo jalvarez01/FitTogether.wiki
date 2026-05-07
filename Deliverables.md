@@ -483,7 +483,7 @@ Provides persistent storage for all system data, including users, posts, relatio
 ### **1. Architecture & Data**
 #### ***1.1 Detail Diagram***
 
-<img width="1592" height="670" alt="Diagrams-Deployment" src="https://github.com/user-attachments/assets/b9e62722-b523-4b21-9595-71a972741633" />
+<img width="1692" height="670" alt="Diagrams-Deployment" src="https://github.com/user-attachments/assets/b9e62722-b523-4b21-9595-71a972741633" />
 
 #### ***1.2 Component Diagram***
 ###### _Note: The diagram has been updated to align with the guidelines provided during the review._
