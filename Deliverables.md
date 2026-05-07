@@ -516,7 +516,7 @@ Provides persistent storage for all system data, including users, posts, relatio
 
 
 #### ***1.3 Data model***
-<img width="8192" height="1568" alt="User Interaction Framework-2026-05-04-015436" src="https://github.com/user-attachments/assets/5e68224d-05a3-4a56-8bb0-c76210417ae6" />
+<img width="1600" height="306" alt="image" src="https://github.com/user-attachments/assets/72d04dc1-bd28-4395-b1a7-2c60f77ccae9" />
 
 Link to Diagram: https://mermaid.ai/app/projects/bd7dde6a-b75f-4462-bb32-f5872f19c905/diagrams/e15c452f-6b33-4d7d-9318-1b85df5a7051/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiZTE1YzQ1MmYtNmIzMy00ZDdkLTkzMTgtMWI4NWRmNWE3MDUxIiwiYWNjZXNzIjoiVmlldyIsImlhdCI6MTc3ODE2OTM2Mn0.4Zk1XP5979geZ1deYtanQhnpY1J0tePj2wOgk4V3_kA
 
