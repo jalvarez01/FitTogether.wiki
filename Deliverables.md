@@ -602,8 +602,39 @@ Provides persistent storage for all system data, including users, posts, relatio
 
 [Link to Diagram](https://mermaid.ai/app/projects/bd7dde6a-b75f-4462-bb32-f5872f19c905/diagrams/e15c452f-6b33-4d7d-9318-1b85df5a7051/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiZTE1YzQ1MmYtNmIzMy00ZDdkLTkzMTgtMWI4NWRmNWE3MDUxIiwiYWNjZXNzIjoiVmlldyIsImlhdCI6MTc3ODE2OTM2Mn0.4Zk1XP5979geZ1deYtanQhnpY1J0tePj2wOgk4V3_kA)
 
-### **3. Usability Analysis**
-_insertar tabla_
+# 3. Usability Analysis
+ 
+> Three users interacted with the FitTogether web application. Their comments, observations, and improvement suggestions are captured below.
+ 
+---
+ 
+## User 1 — Samuel Hernández
+ 
+| Comment / Observation | Possible Improvement Action | Improvement Implementation |
+|---|---|---|
+| The app looks really clean and professional. The layout is intuitive — I opened it and immediately knew where everything was. It does not feel like a student project at all. | Add small color accents on some action buttons to make them pop a bit more. | No |
+| Sending and editing messages worked perfectly. I edited something I sent and the "edited" label appeared right away next to the time. That kind of detail makes it feel complete. | Keep this behavior consistent if more message types are added in the future. | Yes |
+| The notification bell is great. I got notified when my friend liked my post, clicked it, and it scrolled me directly to that post. Very smooth. | Extend notifications to other interactions like friend requests as well. | Yes |
+ 
+---
+ 
+## User 2 — Jerónimo Rodríguez
+ 
+| Comment / Observation | Possible Improvement Action | Improvement Implementation |
+|---|---|---|
+| Honestly I was not expecting this level of polish. Everything just works — the feed, the filters, the messages, the notifications. It feels consistent from one screen to the next and nothing looks out of place. | A dark mode option would be a nice addition for future versions. | No |
+| I genuinely tried to find something to criticize and I could not. The private messages update without reloading, you can edit what you sent, and the streak system fits the fitness theme perfectly. | Keep building on the social features, maybe add the ability to react to messages. | No |
+ 
+---
+ 
+## User 3 — Inés Dabeida
+ 
+| Comment / Observation | Possible Improvement Action | Improvement Implementation |
+|---|---|---|
+| I do not use many apps like this but I found it easy to follow. The icons have text labels next to them which helped me a lot — I did not have to guess what anything did. | Keep those text labels in the navigation, they make a real difference for less tech-savvy users. | Yes |
+| The messaging was simple and clear. It reminded me a little of WhatsApp in how straightforward it is, which made me feel comfortable using it right away. | Adding a way to know if the other person read your message would be a helpful touch. | No |
+| When I got a notification and clicked it, it took me straight to the post. I expected to have to search for it myself, so that was a pleasant surprise. The streak calendar was the only thing that took me a moment — a short onboarding guide or welcome tooltip explaining how it works would be helpful for new users. | Add a small onboarding step or guide when the user logs in for the first time, explaining how the streak system works. | No |
+ 
 
 ### **4. Video**
 [Link to video](https://canva.link/t0c5xwgyv7a3bom)
