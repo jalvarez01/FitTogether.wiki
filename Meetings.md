@@ -503,6 +503,9 @@ No, we only had a small setback with publishing the meetings and deliverables on
 - What have you planned for this week?
 We also plan to verify that we have fulfilled all the delivery requirements and upload the corresponding evidence.
 
+<img width="1512" height="982" alt="Screenshot 2026-05-20 at 3 36 32 AM" src="https://github.com/user-attachments/assets/1bc02484-4cc0-4e27-97df-abc3073684b4" />
+
+
 ***
 
 # Retrospectives
