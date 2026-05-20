@@ -422,6 +422,7 @@ No, at the moment we are all aligned and working according to the plan.
 - What have you planned for this week?
 Start developing the sprint 4 requirements, such as allowing users to upload videos as posts and enabling feed post filtering.
 
+
 ## Weekly 14 - 02/05/2026
 
 #### Helen Sanabria
@@ -438,7 +439,6 @@ This week we are planning to organize the tasks for Sprint 4. We will review the
 - Are you facing any problems or issues?
 
 - What have you planned for this week?
-
 
 #### Viviana Arango
 - What work did you complete last week?
@@ -466,6 +466,13 @@ This week we are planning to organize the tasks for Sprint 4. We will review the
 
 - What have you planned for this week?
 
+#### Viviana Arango
+- What work did you complete last week?
+
+- Are you facing any problems or issues?
+No, we have actually been working well. There is good communication, and we are meeting all the project requirements on time.
+- What have you planned for this week?
+
 
 
 ## Weekly 16 - 16/05/2026
@@ -484,9 +491,9 @@ I will continue developing my requirements, write corresponding tests, and coord
 - Are you facing any problems or issues?
 
 - What have you planned for this week?
+
 #### Viviana Arango
 - What work did you complete last week?
-
 - Are you facing any problems or issues?
 No, we have actually been working well. There is good communication, and we are meeting all the project requirements on time.
 - What have you planned for this week?
