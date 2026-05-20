@@ -571,7 +571,21 @@ Provides persistent storage for all system data, including users, posts, relatio
 ## PMV + Documentation
 
 ### **1. Project Requirements**
-_**Insertar tabla**_
+<p>
+  <img width="530" height="640" alt="Screenshot 2026-05-19 at 9 36 08 PM" src="https://github.com/user-attachments/assets/8df5125b-22e0-4a3b-89a6-abeb04df0537" />
+</p>
+
+<p>
+  <img width="550" height="640" alt="Screenshot 2026-05-19 at 9 40 07 PM" src="https://github.com/user-attachments/assets/b9db12f2-8458-4423-a8d1-3788a85945a9" />
+</p>
+
+<p>
+  <img width="574" height="700" alt="Screenshot 2026-05-19 at 9 40 46 PM" src="https://github.com/user-attachments/assets/ed640d79-cd29-416f-847a-6f777cefd6cf" />
+</p>
+
+<p>
+  <img width="530" height="630" alt="Screenshot 2026-05-19 at 9 41 19 PM" src="https://github.com/user-attachments/assets/49814ce0-4833-4a68-ab41-6146fb574f33" />
+</p>
 
 ### **2. System Design**
 #### **_2.1 Deployment View_**
