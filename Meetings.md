@@ -448,6 +448,50 @@ No, we have actually been working well. There is good communication, and we are 
 - What have you planned for this week?
 To start developing the last two requirements assigned to me. Additionally, to refine details so that the web application works optimally.
 
+
+## Weekly 15 - 09/05/2026
+
+#### Helen Sanabria
+- What work did you complete last week?
+I completed the correction of the Data Model based on the feedback and indications given by the professor in class. All the required changes were applied to align the model with the expected structure and relationships.
+- Are you facing any problems or issues?
+No, everything is working as expected and the features are ready.
+- What have you planned for this week?
+This week we are planning to organize the tasks for Sprint 4. We will review the backlog, define priorities, and assign responsibilities to start the next development cycle.
+
+#### Juan José Álvarez
+- What work did you complete last week?
+
+- Are you facing any problems or issues?
+
+- What have you planned for this week?
+
+
+
+## Weekly 16 - 16/05/2026
+
+#### Helen Sanabria
+- What work did you complete last week?
+I prepared the deliverable for Sprint 4 and began working on my assigned requirements for the next sprint.
+- Are you facing any problems or issues?
+No, everything is working as expected and the features are ready.
+- What have you planned for this week?
+I will continue developing my requirements, write corresponding tests, and coordinate with the team for integration.
+
+#### Juan José Álvarez
+- What work did you complete last week?
+
+- Are you facing any problems or issues?
+
+- What have you planned for this week?
+#### Viviana Arango
+- What work did you complete last week?
+
+- Are you facing any problems or issues?
+No, we have actually been working well. There is good communication, and we are meeting all the project requirements on time.
+- What have you planned for this week?
+
+
 ***
 
 # Retrospectives
