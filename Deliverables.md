@@ -602,11 +602,8 @@ Provides persistent storage for all system data, including users, posts, relatio
 
 [Link to Diagram](https://mermaid.ai/app/projects/bd7dde6a-b75f-4462-bb32-f5872f19c905/diagrams/e15c452f-6b33-4d7d-9318-1b85df5a7051/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiZTE1YzQ1MmYtNmIzMy00ZDdkLTkzMTgtMWI4NWRmNWE3MDUxIiwiYWNjZXNzIjoiVmlldyIsImlhdCI6MTc3ODE2OTM2Mn0.4Zk1XP5979geZ1deYtanQhnpY1J0tePj2wOgk4V3_kA)
 
+
 # 3. Usability Analysis
- 
-> Three users interacted with the FitTogether web application. Their comments, observations, and improvement suggestions are captured below.
- 
----
  
 ## User 1 — Samuel Hernández
  
@@ -635,6 +632,7 @@ Provides persistent storage for all system data, including users, posts, relatio
 | The messaging was simple and clear. It reminded me a little of WhatsApp in how straightforward it is, which made me feel comfortable using it right away. | Adding a way to know if the other person read your message would be a helpful touch. | No |
 | When I got a notification and clicked it, it took me straight to the post. I expected to have to search for it myself, so that was a pleasant surprise. The streak calendar was the only thing that took me a moment — a short onboarding guide or welcome tooltip explaining how it works would be helpful for new users. | Add a small onboarding step or guide when the user logs in for the first time, explaining how the streak system works. | No |
  
+---
 
 ### **4. Video**
 [Link to video](https://canva.link/t0c5xwgyv7a3bom)
