@@ -565,4 +565,34 @@ Provides persistent storage for all system data, including users, posts, relatio
 [Link to the video](https://canva.link/6wvqjufaij71e3m)
 
 
+***
 
+# **Deliverable 4**
+## PMV + Documentation
+
+### **1. Project Requirements**
+_**Insertar tabla**_
+
+### **2. System Design**
+#### **_2.1 Deployment View_**
+
+<img width="1692" height="720" alt="Diagrams-Deployment" src="https://github.com/user-attachments/assets/b9e62722-b523-4b21-9595-71a972741633" />
+
+#### **_2.2 Implementation View_**
+![Component Diagram](https://github.com/user-attachments/assets/1bb8c096-6d35-4128-b61e-fc91efac98a3)
+
+[Link To Diagrams](https://drive.google.com/file/d/1zUyUvKNzP0d2yyc1crxdkjpaAYrV0sX5/view?usp=sharing)
+
+#### **_Data Model_**
+<img width="1600" height="306" alt="image" src="https://github.com/user-attachments/assets/72d04dc1-bd28-4395-b1a7-2c60f77ccae9" />
+
+[Link to Diagram](https://mermaid.ai/app/projects/bd7dde6a-b75f-4462-bb32-f5872f19c905/diagrams/e15c452f-6b33-4d7d-9318-1b85df5a7051/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiZTE1YzQ1MmYtNmIzMy00ZDdkLTkzMTgtMWI4NWRmNWE3MDUxIiwiYWNjZXNzIjoiVmlldyIsImlhdCI6MTc3ODE2OTM2Mn0.4Zk1XP5979geZ1deYtanQhnpY1J0tePj2wOgk4V3_kA)
+
+### **3. Usability Analysis**
+_insertar tabla_
+
+### **4. Video**
+_insertar video_
+
+
+***
