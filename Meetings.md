@@ -468,12 +468,13 @@ This week we are planning to organize the tasks for Sprint 4. We will review the
 
 #### Viviana Arango
 - What work did you complete last week?
+I finalized details related to the requirements developed for Sprint 4, ensuring everything worked properly and that no existing features were affected by the new implementations. At the same time, we continued holding team meetings to stay aligned for the delivery.
 
 - Are you facing any problems or issues?
 No, we have actually been working well. There is good communication, and we are meeting all the project requirements on time.
+
 - What have you planned for this week?
-
-
+Since this is the final sprint, our main focus is on refining details to ensure the app works as optimally as possible and preparing for the review.
 
 ## Weekly 16 - 16/05/2026
 
@@ -494,10 +495,13 @@ I will continue developing my requirements, write corresponding tests, and coord
 
 #### Viviana Arango
 - What work did you complete last week?
-- Are you facing any problems or issues?
-No, we have actually been working well. There is good communication, and we are meeting all the project requirements on time.
-- What have you planned for this week?
+We completed all the necessary aspects for Delivery 4, allowing us to prepare for the review and ensure everything functions correctly.
 
+- Are you facing any problems or issues?
+No, we only had a small setback with publishing the meetings and deliverables on the wiki, but we worked well together and supported each other throughout the process.
+
+- What have you planned for this week?
+We also plan to verify that we have fulfilled all the delivery requirements and upload the corresponding evidence.
 
 ***
 
