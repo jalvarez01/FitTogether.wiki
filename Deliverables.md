@@ -606,7 +606,7 @@ Provides persistent storage for all system data, including users, posts, relatio
 _insertar tabla_
 
 ### **4. Video**
-_insertar video_
+[Link to video](https://canva.link/t0c5xwgyv7a3bom)
 
 
 ***
