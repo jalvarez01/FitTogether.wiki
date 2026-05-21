@@ -106,6 +106,19 @@ FitTogether turns fitness into a shared commitment. Not a competition, not a per
 Thank you.
  
 
+# Elevator Pitch 4
+
+January first. Gyms are packed. By March, half those people are gone. By June, almost everyone.
+It's not that they can't do it. It's that nobody noticed when they stopped showing up.
+We are Viviana Arango, Helen Sanabria, and Juan José Álvarez, and this is FitTogether.
+For years we've been told the fitness industry has the answer. Apps that count every calorie. Watches that track every step. Social platforms full of perfect bodies and impossible routines. And yet, somehow, people are quitting more than ever. Because none of that solves the actual problem. The apps don't care if you show up next week. The influencers don't know your name. And scrolling through strangers doing handstands at six in the morning doesn't make you want to train. It makes you want to close the app.
+What actually keeps people going isn't data. It isn't motivation videos. It's someone noticing.
+That's what FitTogether is. A social fitness platform where your progress is shared with friends, not broadcast to the world. You post your workout, your friends see it, you see theirs. Weekly goals, streaks, real conversations. No strangers, no comparison, no performance. Just the people who actually care whether you showed up.
+We've already built it. A working MVP in Django with profiles, a moderated feed, friend systems, private messaging, workout tracking, daily posting limits, and weekly training goals. Everything designed around one principle: structure over pressure, connection over competition.
+And from here, we want to grow. More features, more users, more friend groups holding each other accountable. Because we believe the future of fitness isn't tracking harder. It's training together.
+FitTogether isn't about who's strongest, or who's fastest, or who has the best body.
+It's about who's still here in six months.
+Thank you.
 
 
 
