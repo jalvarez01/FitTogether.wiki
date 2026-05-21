@@ -435,10 +435,13 @@ This week we are planning to organize the tasks for Sprint 4. We will review the
 
 #### Juan José Álvarez
 - What work did you complete last week?
+Last week, I worked on reviewing and refining different technical aspects of the project based on the feedback received. We also organized the requirements and planned how the next sprint features would be implemented.
 
 - Are you facing any problems or issues?
+No, currently everything is progressing correctly. The team communication has been effective and development is moving according to the schedule.
 
 - What have you planned for this week?
+This week, I plan to start developing the new Sprint 4 functionalities and continue improving the integration between the different modules of the application.
 
 #### Viviana Arango
 - What work did you complete last week?
@@ -461,10 +464,13 @@ This week we are planning to organize the tasks for Sprint 4. We will review the
 
 #### Juan José Álvarez
 - What work did you complete last week?
+Last week, I focused on refining the implemented functionalities and verifying that the new features were working correctly without affecting the existing system. We also continued coordinating the final details for the sprint delivery.
 
 - Are you facing any problems or issues?
+No major issues at the moment. The team has been collaborating well, and the project is progressing as expected.
 
 - What have you planned for this week?
+This week, I plan to continue optimizing the application, fixing minor details, and preparing everything required for the final review and testing phase.
 
 #### Viviana Arango
 - What work did you complete last week?
@@ -488,10 +494,13 @@ I will continue developing my requirements, write corresponding tests, and coord
 
 #### Juan José Álvarez
 - What work did you complete last week?
+Last week, I helped finalize the deliverable for Sprint 4 and continued working on the remaining functionalities and improvements assigned to me.
 
 - Are you facing any problems or issues?
+No significant problems. We only had a few minor coordination details during the delivery process, but everything was resolved successfully.
 
 - What have you planned for this week?
+This week, I plan to continue polishing the application, verify that all requirements are fully completed, and support the team with testing and integration tasks.
 
 #### Viviana Arango
 - What work did you complete last week?
